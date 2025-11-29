@@ -1,0 +1,12 @@
+paths:
+  data_path: "data/synthetic_fb_ads_undergarments.csv"
+  logs_path: "logs/run_logs.json"
+  insights_path: "reports/insights.json"
+  creatives_path: "reports/creatives.json"
+  report_path: "reports/report.md"
+
+thresholds:
+  low_ctr: 0.8
+  low_roas: 1.0
+
+seed: 42
